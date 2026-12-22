@@ -12,9 +12,14 @@
   <meta property="og:url" content="https://spear-enterprises.github.io/notewise-princeton/">
   <meta property="og:site_name" content="NoteWise Music Academy — Princeton, TX">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a2426">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="shortcut icon" href="assets/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/notewise-icon.webp">
+  <meta property="og:image" content="https://spear-enterprises.github.io/notewise-princeton/assets/hero-smiling-pianists.webp">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -131,11 +136,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="NoteWise Music Academy Princeton Home">
-        <span class="brand-mark" aria-hidden="true">♪</span>
-        <span class="brand-text">
-          <strong>NoteWise Music Academy</strong>
-          <span>Coming Soon · Princeton, TX</span>
-        </span>
+        <img class="brand-logo" src="assets/notewise-logo-white.webp" alt="NoteWise Music Academy logo" width="900" height="249">
+        <span class="brand-location">Coming Soon · Princeton, TX</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
@@ -171,22 +173,18 @@
             <div><strong>$45 / 30 min</strong><span>Month-to-Month · No Contracts</span></div>
           </div>
         </div>
-        <div class="hero-aside">
-          <div class="info-panel">
-            <span class="eyebrow">Proven North Texas Academy</span>
-            <h2>Established in Denton &amp; Flower Mound — Expanding to Princeton</h2>
-            <p>Backed by NoteWise Music Academy's proven North Texas studios in Denton (3201 Teasley Ln, Bldg 800) and Flower Mound (6021 Morriss Rd, Ste 111).</p>
-            <ul class="check-list">
-              <li>Ages 3 through adult professionals · Zero auditions</li>
-              <li>Musical Ladder System® wristbands, certificates &amp; trophies</li>
-              <li>Background-checked, conservatory-caliber instructors</li>
-              <li>Structured studio calendar with consistent weekly lesson times</li>
-              <li>Polished seasonal recitals &amp; community performances</li>
-            </ul>
-            <div class="panel-foot">
-              <span>Want to start right away?</span>
-              <a href="https://www.notewisemusic.com" target="_blank" rel="noopener">Visit NoteWise Denton (3201 Teasley Ln) →</a>
+        <div class="hero-aside hero-visual">
+          <div class="hero-photo">
+            <img src="assets/hero-smiling-pianists.webp" alt="Two smiling young boys sitting together at a piano" fetchpriority="high">
+            <div class="hero-badge">
+              <img src="assets/notewise-icon.webp" alt="" width="44" height="44">
+              <span><strong>Where Music Dreams Begin</strong>Coming Soon to Princeton, TX</span>
             </div>
+          </div>
+          <div class="hero-thumbs" aria-hidden="true">
+            <img src="assets/cello-smiling-girl.webp" alt="" loading="lazy">
+            <img src="assets/drums-joyful-young-drummer.webp" alt="" loading="lazy">
+            <img src="assets/voice-young-singers.webp" alt="" loading="lazy">
           </div>
         </div>
       </div>
@@ -200,36 +198,90 @@
           <p>Every student receives personalized weekly instruction tailored to their age, pace, and musical goals — all under one roof.</p>
         </div>
         <div class="card-grid">
-          <article class="card">
+          <article class="card card-with-photo">
+            <a class="card-photo" href="piano-lessons.html" tabindex="-1" aria-hidden="true"><img src="assets/hero-smiling-pianists.webp" alt="Two smiling boys sitting at a piano" loading="lazy" decoding="async"></a>
             <span class="card-tag">Ages 4 to Adult</span>
             <h3><a href="piano-lessons.html">Piano Lessons in Princeton</a></h3>
             <p>Classical foundations, chords, worship &amp; pop songs, and confident sight-reading for ages 4 through adult.</p>
             <a class="card-link" href="piano-lessons.html">Explore Piano Lessons →</a>
           </article>
-          <article class="card">
+          <article class="card card-with-photo">
+            <a class="card-photo" href="guitar-lessons.html" tabindex="-1" aria-hidden="true"><img src="assets/guitar-smiling-guitarist.webp" alt="Smiling guitarist playing an acoustic guitar" loading="lazy" decoding="async"></a>
             <span class="card-tag">Ages 6 to Adult</span>
             <h3><a href="guitar-lessons.html">Guitar Lessons in Princeton</a></h3>
             <p>Acoustic, electric, ukulele, and bass instruction tailored to each student's musical goals and favorite genres.</p>
             <a class="card-link" href="guitar-lessons.html">Explore Guitar Lessons →</a>
           </article>
-          <article class="card">
+          <article class="card card-with-photo">
+            <a class="card-photo" href="voice-lessons.html" tabindex="-1" aria-hidden="true"><img src="assets/voice-young-singers.webp" alt="Two smiling young singers sharing a vintage microphone" loading="lazy" decoding="async"></a>
             <span class="card-tag">Ages 6 to Adult</span>
             <h3><a href="voice-lessons.html">Voice Lessons in Princeton</a></h3>
             <p>Healthy vocal technique, breath support, pitch accuracy, and audition preparation for kids, teens, and adults.</p>
             <a class="card-link" href="voice-lessons.html">Explore Voice Lessons →</a>
           </article>
-          <article class="card">
+          <article class="card card-with-photo">
+            <a class="card-photo" href="drum-lessons.html" tabindex="-1" aria-hidden="true"><img src="assets/drums-smiling-drummer.webp" alt="Smiling drummer playing a drum kit" loading="lazy" decoding="async"></a>
             <span class="card-tag">Ages 6 to Adult</span>
             <h3><a href="drum-lessons.html">Drum Lessons in Princeton</a></h3>
             <p>Full drum kit, snare, rhythm, and school band percussion training with energetic, patient instructors.</p>
             <a class="card-link" href="drum-lessons.html">Explore Drums Lessons →</a>
           </article>
-          <article class="card">
+          <article class="card card-with-photo">
+            <a class="card-photo" href="violin-cello-lessons.html" tabindex="-1" aria-hidden="true"><img src="assets/cello-smiling-girl.webp" alt="Smiling young girl playing the cello" loading="lazy" decoding="async"></a>
             <span class="card-tag">Ages 5 to Adult</span>
             <h3><a href="violin-cello-lessons.html">Violin &amp; Cello Lessons in Princeton</a></h3>
             <p>Warm, methodical strings instruction for beginners, school orchestra students, and advancing soloists.</p>
             <a class="card-link" href="violin-cello-lessons.html">Explore Violin &amp; Cello Lessons →</a>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="happy-musicians">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="eyebrow">Every Age, Every Instrument</span>
+          <h2>Happy Musicians, Every Age &amp; Stage</h2>
+          <p>From first notes at age 3 to adult professionals, NoteWise Music Academy students love their lessons, celebrate Musical Ladder System® milestones, and shine at recitals.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item g-wide"><img src="assets/hero-smiling-pianists.webp" alt="Two smiling boys sitting together at a piano" loading="lazy" decoding="async"><figcaption>Piano · Young students</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/cello-smiling-girl.webp" alt="Smiling young girl playing the cello" loading="lazy" decoding="async"><figcaption>Cello</figcaption></figure>
+          <figure class="gallery-item g-tall"><img src="assets/drums-joyful-young-drummer.webp" alt="Joyful young drummer raising drumsticks at a drum kit" loading="lazy" decoding="async"><figcaption>Drums · Young drummer</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/voice-young-singers.webp" alt="Two smiling young singers sharing a vintage microphone" loading="lazy" decoding="async"><figcaption>Voice · Young singers</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/guitar-family-lesson.webp" alt="Smiling father teaching his young daughter acoustic guitar" loading="lazy" decoding="async"><figcaption>Guitar · Family lesson</figcaption></figure>
+          <figure class="gallery-item g-tall"><img src="assets/violin-smiling-boy.webp" alt="Smiling young boy holding a violin and bow" loading="lazy" decoding="async"><figcaption>Violin</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/piano-smiling-student.webp" alt="Smiling young piano student seated at a piano" loading="lazy" decoding="async"><figcaption>Piano</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/ukulele-smiling-student.webp" alt="Smiling young woman playing a pink ukulele" loading="lazy" decoding="async"><figcaption>Ukulele</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/strings-ensemble-laughing.webp" alt="Three smiling young string students laughing together with violins and cello" loading="lazy" decoding="async"><figcaption>Strings · Ensemble</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/drums-smiling-drummer.webp" alt="Smiling adult drummer playing a drum kit" loading="lazy" decoding="async"><figcaption>Drums · Teens &amp; adults</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/violin-lesson-smiles.webp" alt="Smiling young violin student laughing with her teacher" loading="lazy" decoding="async"><figcaption>Violin · Private lesson</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/guitar-smiling-guitarist.webp" alt="Smiling guitarist playing an acoustic guitar" loading="lazy" decoding="async"><figcaption>Guitar · Adults</figcaption></figure>
+          <figure class="gallery-item "><img src="assets/piano-lesson-teacher.webp" alt="Young student and teacher smiling during a piano lesson" loading="lazy" decoding="async"><figcaption>Piano · Private lesson</figcaption></figure>
+          <figure class="gallery-item g-full"><img src="assets/piano-summer-camp-girls.webp" alt="Three smiling young girls gathered around a piano keyboard" loading="lazy" decoding="async"><figcaption>Piano · Group fun</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cream established">
+      <div class="container established-grid">
+        <div class="established-photos">
+          <img src="assets/studio-denton-exterior.webp" alt="NoteWise Music Academy Denton studio exterior at 3201 Teasley Lane" loading="lazy" decoding="async">
+          <img src="assets/studio-flower-mound-exterior.webp" alt="NoteWise Music Academy Flower Mound studio exterior at 6021 Morriss Road" loading="lazy" decoding="async">
+        </div>
+        <div class="established-copy">
+          <img class="established-logo" src="assets/notewise-logo-dark.webp" alt="NoteWise Music Academy logo" width="900" height="249" loading="lazy">
+          <span class="eyebrow">Proven North Texas Academy</span>
+          <h2>Established in Denton &amp; Flower Mound. Expanding to Princeton.</h2>
+          <p>NoteWise Music Academy has taught 10,000+ North Texas students with 49+ vetted instructors across our Denton studio (3201 Teasley Ln, Building 800) and Flower Mound studio (6021 Morriss Rd, Suite 111). The same Musical Ladder System®, background-checked teachers, structured studio calendar, and joyful recitals are coming to Princeton.</p>
+          <ul class="check-list check-list-dark">
+            <li>Ages 3 through adult professionals · Zero auditions</li>
+            <li>Musical Ladder System® wristbands, certificates &amp; trophies</li>
+            <li>Background-checked, conservatory-caliber instructors</li>
+            <li>Structured studio calendar with consistent weekly lesson times</li>
+            <li>Polished seasonal recitals &amp; community performances</li>
+          </ul>
+          <a class="btn btn-outline" href="https://www.notewisemusic.com" target="_blank" rel="noopener">Visit notewisemusic.com →</a>
         </div>
       </div>
     </section>
@@ -402,6 +454,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
+        <a class="footer-logo-link" href="index.html"><img class="footer-logo" src="assets/notewise-logo-white.webp" alt="NoteWise Music Academy logo" width="900" height="249" loading="lazy"></a>
         <div class="footer-brand">NoteWise Music Academy · Princeton, TX</div>
         <p class="footer-copy">Coming Soon to Princeton, TX. Founded by Brittany Spear and established in North Texas at <strong>3201 Teasley Ln, Building 800, Denton, TX 76210</strong> and <strong>6021 Morriss Rd, Suite 111, Flower Mound, TX 75028</strong>.</p>
         <p class="footer-copy">Questions? Call <a href="tel:+18558651500">(855) 865-1500</a> or visit <a href="https://www.notewisemusic.com" target="_blank" rel="noopener">notewisemusic.com</a>.</p>
