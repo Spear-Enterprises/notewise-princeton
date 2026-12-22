@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spear-enterprises.github.io/notewise-princeton/sitemap.xml

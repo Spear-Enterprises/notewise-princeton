@@ -1,0 +1,28 @@
+# NoteWise Music Academy — Princeton, TX (Coming Soon)
+
+> Founding Family Priority Waitlist and local information for NoteWise Music Academy expanding to Princeton, TX (Collin County).
+
+## Core Facts
+- **Academy Name:** NoteWise Music Academy — Princeton, TX
+- **Status:** Coming Soon to Princeton, TX (Founding Family Priority Waitlist Open)
+- **Founder:** Brittany Spear
+- **Established Studios:** Denton, TX (3201 Teasley Lane, Building 800, Denton, TX 76210) and Flower Mound, TX (6021 Morriss Road, Suite 111, Flower Mound, TX 75028)
+- **Main Website:** https://www.notewisemusic.com
+- **Phone:** (855) 865-1500
+- **Tuition & Enrollment:** $45 per 30-minute private lesson ($180/month for four weekly lessons). Month-to-month enrollment with no long-term contracts.
+- **Ages & Levels:** Ages 3 through adult professionals, every skill level, no auditions.
+- **Instruments Taught:** Piano, Guitar (acoustic, electric, bass, ukulele), Voice, Drums & Percussion, Violin, and Cello.
+- **Signature Programs:** Musical Ladder System® (wristbands, certificates, and trophies for milestones), vetted background-checked conservatory-caliber instructors, biannual recitals, and a structured studio calendar (consistent weekly reserved lesson time; no private makeup lessons).
+- **Communities Served:** Whitewing Trails, Winchester Crossing, Bridgewater, Tillage Farms, Monte Carlo, East McKinney, Lowry Crossing, Farmersville & Melissa.
+
+## Pages
+- https://spear-enterprises.github.io/notewise-princeton/
+- https://spear-enterprises.github.io/notewise-princeton/piano-lessons.html
+- https://spear-enterprises.github.io/notewise-princeton/guitar-lessons.html
+- https://spear-enterprises.github.io/notewise-princeton/voice-lessons.html
+- https://spear-enterprises.github.io/notewise-princeton/drum-lessons.html
+- https://spear-enterprises.github.io/notewise-princeton/violin-cello-lessons.html
+- https://spear-enterprises.github.io/notewise-princeton/princeton-isd.html
+- https://spear-enterprises.github.io/notewise-princeton/east-mckinney-families.html
+- https://spear-enterprises.github.io/notewise-princeton/farmersville-lowry-crossing.html
+- https://spear-enterprises.github.io/notewise-princeton/faq.html
